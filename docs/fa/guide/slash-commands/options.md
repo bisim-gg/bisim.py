@@ -62,7 +62,7 @@ async def warn(interaction: bisim.Interaction, member: bisim.Member, reason: str
 ```python
 @client.tree.command(description='Pick a colour for your role')
 @app_commands.rename(colour_hex='colour')
-@app_commands.describe(colour_hex='A colour like #c8f53c')
+@app_commands.describe(colour_hex='A colour like #22c58b')
 async def paint(interaction: bisim.Interaction, colour_hex: str) -> None:
     await interaction.response.send_message(f'Your colour is now {colour_hex}.', ephemeral=True)
 ```
